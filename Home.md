@@ -8,23 +8,31 @@ Welcome to the YARC wiki!
 * Favorites
 * Import / Export
 * Request History
-* Headers
+* Custom Headers
 * Basic Authentication
 * Request Response
-* More information
 
 ***
 
 ### Overview
+
 YARC is an easy-to-use REST Client for Google Chrome. Use it to develop, test and debug RESTful services. It supports GET, POST, PUT, DELETE, PATCH, HEAD and OPTIONS request methods.
 
+
 ### Install
+
 ![Install](https://raw.githubusercontent.com/paulhitz/yet-another-rest-client/gh-pages/img/ChromeWebStore_BadgeWBorder_v2_206x58.png)
 
+
 ### Send Request
-You can send a request by simply specifying a URL (e.g. http://www.google.com) in the 'URL' field and pressing the 'Send Request' button. By default it will be a GET request. This is similar to how a browser functions.
+
+You can send a basic request by simply specifying a URL (e.g. http://www.google.com) in the 'URL' field and pressing the 'Send Request' button. By default it will be a GET request. This is similar to how a browser functions.
+
+For more complex requests, use a RESTful service and experiment with basic CRUD operations (POST / GET / PUT / DELETE).
+
 
 ### Favorites
+
 To add a request to favorites, simply press the star icon next to the 'URL' field or select 'Save Current Request' in the Favorites menu. You'll need to specify a name in order to add a favorite.
 
 The saved favorite will include the request URL and any custom headers. To re-apply the favorite, simply select it from the Favorites menu.
@@ -43,9 +51,23 @@ It can also be used to back-up favorites.
 
 ### Request History
 
+Every request is automatically saved so it can easily be re-used at any time. Nothing is lost.
+
+The date, payload, headers, request method, response time and the response body are saved as part of the request history. Only response bodies less than 100KB are saved.
 
 
-### Headers
+### Custom Headers
+
+Custom headers can easily be added to requests. A number of common headers are provided and new ones can be added, edited or deleted. 
+
+Saved custom headers are synced with your Google profile.
+
+
 ### Basic Authentication
+
+YARC supports Basic Authentication. Simply enter a username/password and YARC will generate the authorization header.
+
+
 ### Request Response
-### More information
+
+The request response contains a response body (with syntax highlighting) and the request/response headers. The time taken for the service to respond is also included.
