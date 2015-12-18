@@ -2,16 +2,6 @@
 
 Welcome to the YARC wiki!
 
-* Overview
-* Install
-* Send Request
-* Favorites
-* Import / Export
-* Request History
-* Custom Headers
-* Basic Authentication
-* Request Response
-
 ***
 
 ### Overview
