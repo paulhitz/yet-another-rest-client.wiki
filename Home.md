@@ -11,7 +11,10 @@ YARC is an easy-to-use REST Client for Google Chrome. Use it to develop, test an
 
 ### Install
 
-The tool is packaged as a Chrome extension. Installation is trivial. It can be installed from the Chrome Web Store...
+The tool is available as either a Chrome Extension or a Chrome App. Installation is trivial. It can be installed from the Chrome Web Store...
+
+* [Install the Extension](https://chrome.google.com/webstore/detail/yarc-yet-another-rest-cli/ehafadccdcdedbhcbddihehiodgcddpl)
+* [Install the Chrome App](https://chrome.google.com/webstore/detail/yet-another-rest-client-c/oaelcicjdkdkcioniblhpnanpnhegoad)
 
 [![Install](https://raw.githubusercontent.com/paulhitz/yet-another-rest-client/master/img/ChromeWebStore_Badge_v2_496x150.png)](https://chrome.google.com/webstore/detail/yarc-yet-another-rest-cli/ehafadccdcdedbhcbddihehiodgcddpl)
 
